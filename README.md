@@ -1,10 +1,12 @@
 <img src="assets/banner-animated.svg" alt="Nym Kiprop, Backend Software Engineer" width="100%">
 
-**I'm Nym Kiprop, a backend software engineer in Nairobi, Kenya.** I build production-oriented APIs, payment ledgers and developer tools in Python, Java, Rust and Go, and I care about reliable backends and AI evaluation environments. BSc IT at KCA University.
+**Squeak! I'm Nym Kiprop, a backend software engineer in Nairobi, Kenya.** I build production-oriented APIs, payment ledgers and developer tools in Python, Java, Rust and Go, and I care about reliable backends and AI evaluation environments. BSc IT at KCA University.
 
 **Open to backend and AI-evaluation roles.** [Portfolio](https://glittering-salamander-5203f1.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/nym-kiprop-b5156a3a5) · [Email](mailto:nymkprop09@gmail.com) · [CV](https://glittering-salamander-5203f1.netlify.app/Nym_Kiprop_CV.pdf)
 
-## Selected work
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🧀 Things I've built
 
 <table>
   <tr>
@@ -17,11 +19,15 @@
   </tr>
 </table>
 
-## Stack
+<img src="assets/divider.svg" width="100%" alt="">
 
-![](https://skillicons.dev/icons?i=python,java,rust,go,ts,js,php,postgres,mysql,fastapi,docker,git,github,linux,prometheus&theme=dark)
+## 🧰 My toolbox
 
-## Why me
+![](https://skillicons.dev/icons?i=python,java,rust,go,ts,js,php,postgres,mysql,fastapi,docker,git,github,linux,prometheus&theme=light)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## ⭐ Why me
 
 - **Correctness first:** idempotency, ordered row locking and DB constraints so concurrent requests never corrupt money or state.
 - **Tested and measured:** concurrency, idempotency and failure tests, plus p50/p95/p99 benchmarks.
