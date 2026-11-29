@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Nym Kiprop, Backend Software Engineer" width="100%">
+<img src="assets/banner-animated.svg" alt="Nym Kiprop, Backend Software Engineer" width="100%">
 
 **I'm Nym Kiprop, a backend software engineer in Nairobi, Kenya.** I build production-oriented APIs, payment ledgers and developer tools in Python, Java, Rust and Go, and I care about reliable backends and AI evaluation environments. BSc IT at KCA University.
 
